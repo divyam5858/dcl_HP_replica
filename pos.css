@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    .navbar{
+        background-color: black;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        ol{
+            display: flex;
+            gap: 30px;
+            li{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 50px;
+                width: 100px;
+                border-radius: 10px;
+                background-color: red;
+                list-style: none;
+                color: black;
+            }
+            #contact{
+               
+                height: 30px;
+                position: absolute;
+                background-color: aliceblue;
+                bottom: 0px;
+                right: 0px;
+                border: 1px solid black;
+            }
+        }
+    }
+}
